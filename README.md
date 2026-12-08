@@ -3,8 +3,15 @@
 A simple login page. FastAPI backend, Vue 3 frontend, credentials held in a
 plain `.txt` file — no database.
 
+**Repository:** <https://github.com/Irfan-28/login-app-python-vue>
+
+```bash
+git clone https://github.com/Irfan-28/login-app-python-vue.git
+cd login-app-python-vue
 ```
-LOGIN 2/
+
+```
+login-app-python-vue/
 ├── backend/    FastAPI API   → http://localhost:8001
 └── frontend/   Vue 3 + Vite  → http://localhost:5173
 ```
@@ -37,7 +44,7 @@ Seeded accounts:
 **1. Backend** (needs Python 3.10+)
 
 ```powershell
-cd "D:\LOGIN 2\backend"
+cd backend
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m uvicorn main:app --port 8001
@@ -46,7 +53,7 @@ python -m venv .venv
 **2. Frontend** (needs Node)
 
 ```powershell
-cd "D:\LOGIN 2\frontend"
+cd frontend
 npm install
 npm run dev
 ```
